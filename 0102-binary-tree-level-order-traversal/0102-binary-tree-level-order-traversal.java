@@ -20,32 +20,32 @@ class Solution {
             return res;
         }
 
-        Queue<TreeNode> queue = new LinkedList<>();
-        queue.add(root);
-        queue.add(null);
+        Queue<TreeNode> q = new LinkedList<>();
+        q.add(root);
+        q.add(null);
 
         List<Integer> list = new ArrayList<>();
+        while(!q.isEmpty()){
+            TreeNode currNode = q.remove();
 
-        while(!queue.isEmpty()){
-            TreeNode currentNode = queue.remove();
-            if(currentNode == null){
+            if(currNode == null){
                 res.add(list);
                 list = new ArrayList<>();
 
-                if(queue.isEmpty()){
+                if(q.isEmpty()){
                     break;
                 }else{
-                    queue.add(null);
+                    q.add(null);
                 }
             }else{
-                list.add(currentNode.val);
+                list.add(currNode.val);
 
-                if(currentNode.left != null){
-                    queue.add(currentNode.left);
+                if(currNode.left != null){
+                    q.add(currNode.left);
                 }
 
-                if(currentNode.right != null){
-                    queue.add(currentNode.right);
+                if(currNode.right != null){
+                    q.add(currNode.right);
                 }
             }
         }
