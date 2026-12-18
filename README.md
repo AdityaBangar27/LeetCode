@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/AdityaBangar27/LeetCode/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/AdityaBangar27/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/AdityaBangar27/LeetCode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/AdityaBangar27/LeetCode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/AdityaBangar27/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/AdityaBangar27/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/AdityaBangar27/LeetCode/tree/master/0268-missing-number) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/AdityaBangar27/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/AdityaBangar27/LeetCode/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/AdityaBangar27/LeetCode/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/AdityaBangar27/LeetCode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/AdityaBangar27/LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/AdityaBangar27/LeetCode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/AdityaBangar27/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/AdityaBangar27/LeetCode/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/AdityaBangar27/LeetCode/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/AdityaBangar27/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/AdityaBangar27/LeetCode/tree/master/0268-missing-number) |
@@ -361,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/AdityaBangar27/LeetCode/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/AdityaBangar27/LeetCode/tree/master/0067-add-binary) |
 | [1920-build-array-from-permutation](https://github.com/AdityaBangar27/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AdityaBangar27/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/AdityaBangar27/LeetCode/tree/master/2295-replace-elements-in-an-array) |
